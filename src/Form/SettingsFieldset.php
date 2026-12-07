@@ -10,7 +10,7 @@ class SettingsFieldset extends Fieldset
     protected $label = 'Menu'; // @translate
 
     protected $elementGroups = [
-        'menu' => 'Menu', // @translate
+        'menus' => 'Menu', // @translate
     ];
 
     public function init(): void
@@ -23,7 +23,7 @@ class SettingsFieldset extends Fieldset
                 'name' => 'menu_update_resources',
                 'type' => CommonElement\OptionalRadio::class,
                 'options' => [
-                    'element_group' => 'menu',
+                    'element_group' => 'menus',
                     'label' => 'Update resources on menu saving', // @translate
                     'value_options' => [
                         'no' => 'No', // @translate
@@ -40,7 +40,7 @@ class SettingsFieldset extends Fieldset
                 'name' => 'menu_update_templates',
                 'type' => CommonElement\OptionalResourceTemplateSelect::class,
                 'options' => [
-                    'element_group' => 'menu',
+                    'element_group' => 'menus',
                     'label' => 'Limit update to specific templates', // @translate
                 ],
                 'attributes' => [
@@ -54,7 +54,7 @@ class SettingsFieldset extends Fieldset
                 'name' => 'menu_properties_broader',
                 'type' => CommonElement\OptionalPropertySelect::class,
                 'options' => [
-                    'element_group' => 'menu',
+                    'element_group' => 'menus',
                     'label' => 'Properties to store a broader linked resource', // @translate
                     'info' => 'Automatically update resources by adding a value to it when the menu uses resources. It may be dcterms:isPartOf or skos:broader or any other property.', // @translate
                     'empty_option' => '',
@@ -71,7 +71,7 @@ class SettingsFieldset extends Fieldset
                 'name' => 'menu_properties_narrower',
                 'type' => CommonElement\OptionalPropertySelect::class,
                 'options' => [
-                    'element_group' => 'menu',
+                    'element_group' => 'menus',
                     'label' => 'Properties to store a narrower linked resource', // @translate
                     'info' => 'Automatically update resources by adding a value to it when the menu uses resources. It may be dcterms:hasPart or skos:narrower or any other property.', // @translate
                     'empty_option' => '',

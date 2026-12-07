@@ -12,7 +12,7 @@ class SiteSettingsFieldset extends Fieldset
     protected $label = 'Menu'; // @translate
 
     protected $elementGroups = [
-        'menu' => 'Menu', // @translate
+        'menus' => 'Menu', // @translate
         'breadcrumbs' => 'Breadcrumbs', // @translate
     ];
 
@@ -28,7 +28,7 @@ class SiteSettingsFieldset extends Fieldset
                 'name' => 'menu_resource_menu',
                 'type' => MenuElement\MenuSelect::class,
                 'options' => [
-                    'element_group' => 'menu',
+                    'element_group' => 'menus',
                     'label' => 'Menu for resource pages', // @translate
                     'info' => 'Select the menu to display on resource pages (items, media, item sets) via the resource block "Menu".', // @translate
                 ],
