@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-18 11:22+0000\n"
+"POT-Creation-Date: 2026-12-07 00:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -221,38 +221,38 @@ msgstr ""
 msgid "No menu exists with name \"{menu_name}\" in site #{site_id}."
 msgstr ""
 
-#: src/Job/MenuUpdateTreeInResources.php:93
+#: src/Job/MenuUpdateTreeInResources.php:92
 msgid "The settings does not require to update resources."
 msgstr ""
 
-#: src/Job/MenuUpdateTreeInResources.php:109
+#: src/Job/MenuUpdateTreeInResources.php:108
 msgid ""
 "No relations to create: settings \"broader\" and \"narrower\" are no defined."
 msgstr ""
 
-#: src/Job/MenuUpdateTreeInResources.php:121
+#: src/Job/MenuUpdateTreeInResources.php:120
 msgid "Settings for \"broader\" or \"narrower\" are not correct."
 msgstr ""
 
-#: src/Job/MenuUpdateTreeInResources.php:144
+#: src/Job/MenuUpdateTreeInResources.php:142
 msgid "Resource #{resource_id} does not exist."
 msgstr ""
 
-#: src/Job/MenuUpdateTreeInResources.php:157
+#: src/Job/MenuUpdateTreeInResources.php:155
 msgid "Resource #{resource_id} has no template and cannot be updated."
 msgstr ""
 
-#: src/Job/MenuUpdateTreeInResources.php:165
+#: src/Job/MenuUpdateTreeInResources.php:163
 #, php-format
 msgid "Resource #%1$d has a template not in the limited list of templates."
 msgstr ""
 
-#: src/Job/MenuUpdateTreeInResources.php:183
+#: src/Job/MenuUpdateTreeInResources.php:181
 msgid ""
 "The template {template_label} (#{template_id}) has no properties to update."
 msgstr ""
 
-#: src/Job/MenuUpdateTreeInResources.php:233
+#: src/Job/MenuUpdateTreeInResources.php:231
 msgid ""
 "End of the job: {total} menu elements, {count} resources, {count_updated}/"
 "{count_processed} resources updated, {count_error} errors."

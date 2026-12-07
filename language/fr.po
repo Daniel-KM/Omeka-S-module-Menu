@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-18 11:22+0000\n"
-"PO-Revision-Date: 2026-08-31 00:00+0000\n"
+"POT-Creation-Date: 2026-12-07 00:00+0000\n"
+"PO-Revision-Date: 2026-12-07 00:00+0000\n"
 "Last-Translator: Daniel Berthereau <Daniel.fr@Berthereau.net>\n"
 "Language-Team: \n"
 "Language: fr\n"
@@ -65,6 +65,7 @@ msgid "Search results"
 msgstr "Résultats de recherche"
 
 #: src/View/Helper/Breadcrumbs.php:156
+#, php-format
 msgid "Search: %s"
 msgstr "Recherche : %s"
 
@@ -235,46 +236,46 @@ msgstr "Remplir comme terme spécifique à l’enregistrement du menu"
 msgid "No menu exists with name \"{menu_name}\" in site #{site_id}."
 msgstr "Aucun menu avec le nom \"{menu_name}\" dans le site #{site_id}."
 
-#: src/Job/MenuUpdateTreeInResources.php:93
+#: src/Job/MenuUpdateTreeInResources.php:92
 msgid "The settings does not require to update resources."
 msgstr "Les paramètres ne demandent pas de mettre à jour les ressources."
 
-#: src/Job/MenuUpdateTreeInResources.php:109
+#: src/Job/MenuUpdateTreeInResources.php:108
 msgid ""
 "No relations to create: settings \"broader\" and \"narrower\" are no defined."
 msgstr ""
 "Aucune relation créée: les paramètres \"générique\" et \"spécifiques\" ne "
 "sont pas définis."
 
-#: src/Job/MenuUpdateTreeInResources.php:121
+#: src/Job/MenuUpdateTreeInResources.php:120
 msgid "Settings for \"broader\" or \"narrower\" are not correct."
 msgstr ""
 "Les paramètres pour \"générique\" ou \"spécifique\" ne sont pas corrects."
 
-#: src/Job/MenuUpdateTreeInResources.php:144
+#: src/Job/MenuUpdateTreeInResources.php:142
 msgid "Resource #{resource_id} does not exist."
 msgstr "La ressource #{resource_id} n’existe pas."
 
-#: src/Job/MenuUpdateTreeInResources.php:157
+#: src/Job/MenuUpdateTreeInResources.php:155
 msgid "Resource #{resource_id} has no template and cannot be updated."
 msgstr ""
 "La ressource #{resource_id} n’a pas de modèle et ne peut pas être mise à "
 "jour."
 
-#: src/Job/MenuUpdateTreeInResources.php:165
+#: src/Job/MenuUpdateTreeInResources.php:163
 #, php-format
 msgid "Resource #%1$d has a template not in the limited list of templates."
 msgstr ""
 "La ressource #%1$d a un modèle qui n’est pas dans la liste des modèles."
 
-#: src/Job/MenuUpdateTreeInResources.php:183
+#: src/Job/MenuUpdateTreeInResources.php:181
 msgid ""
 "The template {template_label} (#{template_id}) has no properties to update."
 msgstr ""
 "Le modèle {template_label} (#{template_id}) n’a pas de propriété à mettre à "
 "jour."
 
-#: src/Job/MenuUpdateTreeInResources.php:233
+#: src/Job/MenuUpdateTreeInResources.php:231
 msgid ""
 "End of the job: {total} menu elements, {count} resources, {count_updated}/"
 "{count_processed} resources updated, {count_error} errors."
